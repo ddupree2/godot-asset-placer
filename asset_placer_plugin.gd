@@ -377,7 +377,9 @@ func _forward_3d_gui_input(viewport_camera, event):
 						return _handled()
 				return _handled()
 			if event.button_mask == 0:
-				return _handled()
+				# Let the viewport see plain motion too: it ends a middle-mouse orbit/pan on it, and
+				# swallowing it leaves the viewport stuck mid-navigation, blocking right-click freelook.
+				return EditorPlugin.AFTER_GUI_INPUT_PASS
 
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_RIGHT:
