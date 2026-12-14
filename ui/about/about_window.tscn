@@ -91,7 +91,7 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 24
-text = "1.1.5"
+text = "1.7.2"
 horizontal_alignment = 1
 
 [node name="ChangelogLinkButton" type="LinkButton" parent="UpdatePopup/MarginContainer/Vbox/HBoxContainer" unique_id=1015748853]
@@ -100,7 +100,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 24
 text = "View Changelog"
-uri = "https://github.com/levinzonr/godot-asset-placer/blob/main/CHANGELOG.md#115"
+uri = "https://github.com/levinzonr/godot-asset-placer/releases/tag/1.7.2"
 
 [node name="Spacing2" type="Control" parent="UpdatePopup/MarginContainer/Vbox" unique_id=698782035]
 custom_minimum_size = Vector2(0, 32.14)
@@ -119,6 +119,7 @@ text = "Download Update"
 
 [node name="ApplyUpdateAndRestartBtn" type="Button" parent="UpdatePopup/MarginContainer/Vbox" unique_id=1204746069]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
 text = "Apply Update and Restart"
 
@@ -146,15 +147,14 @@ text = "Asset Placer"
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 4
-text = ""
+text = "Version 1.6.0"
 
 [node name="UpdateButton" type="Button" parent="MarginContainer/CenterContainer/VBoxContainer" unique_id=133643675]
 unique_name_in_owner = true
-visible = false
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/h_separation = 4
-text = "Version 1.1.5 Availalbe"
+text = "Version 1.7.2 Availalbe"
 icon = SubResource("Texture2D_4v60v")
 
 [node name="Space" type="Control" parent="MarginContainer/CenterContainer/VBoxContainer" unique_id=1130040503]

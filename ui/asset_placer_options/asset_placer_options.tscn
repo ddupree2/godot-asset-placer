@@ -155,13 +155,12 @@ layout_mode = 2
 size_flags_horizontal = 3
 max_value = 200.0
 step = 0.1
-value = 34.9
 
 [node name="BrushRadiusValue" type="Label" parent="VBoxContainer/BrushSettingsSection/BrushRadiusRow" unique_id=987654329]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(40, 0)
 layout_mode = 2
-text = "34.9"
+text = "0.0"
 horizontal_alignment = 2
 
 [node name="BrushDensityRow" type="HBoxContainer" parent="VBoxContainer/BrushSettingsSection" unique_id=987654330]
